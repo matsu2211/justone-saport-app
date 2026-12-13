@@ -1,5 +1,19 @@
 
+import { NGMode } from '../types';
 import { ngWordData } from './ngWordData';
+
+export const getNGCountByMode = (mode: NGMode): number => {
+  switch (mode) {
+    case NGMode.EASY:
+      return 2;
+    case NGMode.NORMAL:
+      return 3;
+    case NGMode.HARD:
+      return 4;
+    case NGMode.SUPER_HARD:
+      return 5;
+  }
+};
 
 export const wordList: string[] = Object.keys(ngWordData);
 
